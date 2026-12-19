@@ -28,7 +28,7 @@ nix run github:bharatsikka/hermeval#ui
 
 ## Books
 
-- *Practical Data Analytics for BFSI*, with P. Yadav and P. Verma (Orange Education, 2023)
+- [*Practical Data Analytics for BFSI*](https://www.amazon.com/dp/9388590902), with P. Yadav and P. Verma (Orange Education, 2023) · [code](https://github.com/OrangeAVA/Practical-Data-Analytics-for-BFSI)
 - [*Elements of Deep Learning for Computer Vision*](https://www.amazon.com/dp/B097TNCSM8) (BPB Publications, 2021)
 
 ## Contact
