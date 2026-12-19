@@ -1,6 +1,6 @@
 # Bharat Sikka
 
-I build agentic AI systems and tools that make LLM evaluation trustworthy, and I use Nix to make them reproducible. I'm based in Mumbai and have worked in machine learning for financial services for most of my career.
+I'm a data scientist who builds agentic AI systems and tools that make LLM evaluation trustworthy, and I use Nix to make them reproducible. I'm based in Mumbai and have worked in machine learning for financial services for most of my career.
 
 ## hermeval: can you trust that benchmark score?
 
