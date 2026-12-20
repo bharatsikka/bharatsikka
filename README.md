@@ -20,6 +20,12 @@ The [results and their limits](https://github.com/bharatsikka/hermeval#what-we-f
 
 Nix is a large part of my daily work. I use Nixpkgs, NixOS and flakes to package and maintain R and Python data science toolkits for teams in several countries, and to ship AI tools as reproducible builds.
 
+[**nix-data-science**](https://github.com/bharatsikka/nix-data-science) shows how I do it: Python, R and Java environments for Linux and macOS, built from plain lists of packages. Several versions live side by side, and overlays change single packages, such as pandas 3 next to pandas 2. JupyterLab, Spark, Emacs, VS Code and Positron come set up for each bundle's languages. To try it:
+
+```sh
+nix develop github:bharatsikka/nix-data-science
+```
+
 hermeval applies the same idea to evaluation: a score should be as reproducible as a build. [Its flake](https://github.com/bharatsikka/hermeval/blob/main/docs/nix.md) provides the app, development and GPU shells, an overlay and the checks CI runs. To try the browser UI without installing hermeval:
 
 ```sh
